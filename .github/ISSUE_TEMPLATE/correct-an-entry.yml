@@ -1,0 +1,23 @@
+name: Correct an entry
+description: A price, system, license or link is wrong or out of date.
+title: "Fix: "
+labels: ["correction"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the page that shows it
+    validations:
+      required: true

@@ -1,0 +1,44 @@
+name: Suggest a tool
+description: Add a screen recorder, or something that makes recordings more useful.
+title: "Add: "
+labels: ["new tool"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name and link
+      description: The maker's own site or repository.
+      placeholder: Example Recorder, https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do that the listed tools don't?
+      description: One or two plain sentences.
+    validations:
+      required: true
+  - type: input
+    id: systems
+    attributes:
+      label: Where does it run?
+      placeholder: Mac, Windows, Linux, Chrome, iPhone, Android
+    validations:
+      required: true
+  - type: input
+    id: price
+    attributes:
+      label: Price or license
+      placeholder: Free plan and $10 a month, or MIT
+    validations:
+      required: true
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Do you work on this tool?
+      description: Either answer is fine.
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
